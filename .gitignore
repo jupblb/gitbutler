@@ -18,6 +18,7 @@ e2e/web/test-results/
 .env.*
 node_modules
 .direnv/
+.envrc
 
 # Logs
 logs
